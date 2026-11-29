@@ -4,15 +4,15 @@ Trang marketing và tài liệu nội bộ cho hệ sinh thái **roomieVerse Lab
 
 ## Tổng quan
 
-Repository này chứa website tĩnh (static site) giới thiệu **Roomio**, **roomieVerse** và **Roomibase**, cùng các trang pháp lý, đội ngũ và pitch deck Pre-Seed dành cho nhà đầu tư. Site được tối ưu tốc độ tải, responsive trên mobile, hỗ trợ dark/light mode và đa ngôn ngữ (Tiếng Việt, English, العربية).
+Repository này chứa website tĩnh (static site) giới thiệu **roomio**, **roomieVerse** và **roomibase**, cùng các trang pháp lý, đội ngũ và pitch deck Pre-Seed dành cho nhà đầu tư. Site được tối ưu tốc độ tải, responsive trên mobile, hỗ trợ dark/light mode và đa ngôn ngữ (Tiếng Việt, English, العربية).
 
 ## Hệ sinh thái sản phẩm
 
 | Sản phẩm | Vai trò | Trạng thái / liên kết (từ nội dung site) |
 |----------|---------|------------------------------------------|
-| **Roomio** | Vận hành và quản lý phòng cho thuê — hợp đồng, hóa đơn, thu tiền, nhắc nợ và gửi bill tự động. | [roomio.roomieverse.me](https://roomio.roomieverse.me), demo [roomiodemo.roomieverse.me](https://roomiodemo.roomieverse.me) |
+| **roomio** | Vận hành và quản lý phòng cho thuê — hợp đồng, hóa đơn, thu tiền, nhắc nợ và gửi bill tự động. | [roomio.roomieverse.me](https://roomio.roomieverse.me), demo [roomiodemo.roomieverse.me](https://roomiodemo.roomieverse.me) |
 | **roomieVerse** | Tìm phòng share và bạn ở ghép trực tiếp, không qua trung gian. | [roomieverse.blog](https://roomieverse.blog) |
-| **Roomibase** | Tìm phòng và nhà cho thuê nguyên căn. | Sắp ra mắt; giới thiệu trên `/roomieverse`; mục nav trỏ cùng route roomieverse |
+| **roomibase** | Tìm phòng và nhà cho thuê nguyên căn. | Sắp ra mắt; giới thiệu trên `/roomieverse`; mục nav trỏ cùng route roomieverse |
 
 Luồng hành trình trên trang chủ: (01) tìm nhà qua Roomibase → (02) ở ghép / bạn cùng phòng qua roomieVerse → (03) vận hành cho chủ nhà qua Roomio.
 
